@@ -143,7 +143,6 @@ describe('express adapter', () => {
     close();
   });
 
-  // No body-parser middleware, so the adapter reads the raw request body itself.
   test.each([
     'application/json; charset=utf-8',
     'application/json;charset=UTF-8',
